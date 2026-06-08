@@ -2,7 +2,7 @@
 const std = @import("std");
 const Io = std.Io;
 
-const scanner = @import("scanner.zig");
+const tokenizer = @import("tokenizer.zig");
 
 /// This is a documentation comment to explain the `printAnotherMessage` function below.
 ///
@@ -20,5 +20,5 @@ test "basic add functionality" {
 }
 
 test "all decls" {
-    _ = scanner;
+    _ = tokenizer;
 }
